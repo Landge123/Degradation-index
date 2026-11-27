@@ -1,0 +1,1 @@
+- Torch issue FIXED. The default PyPI wheel was missing a C++ dependency (fbgemm.dll error). Solution: uninstall and reinstall using the official PyTorch CPU index (torch==2.4.0+cpu). Import verified. CUDA: False (expected, CPU build).
