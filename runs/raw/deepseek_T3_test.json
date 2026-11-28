@@ -1,0 +1,5 @@
+{
+    "task": "T3",
+    "prompt": "Summarize this news article in exactly 3 sentences. Sentence 1 must start with 'The primary event was'. Sentence 3 must end with 'according to officials.'\nText: The city council voted 7-2 on Tuesday to approve the $4.5 million budget for repairing the Main Street bridge.",
+    "output": "ERROR: 402 Client Error: Payment Required for url: https://api.deepseek.com/chat/completions"
+}

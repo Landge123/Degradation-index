@@ -1,0 +1,5 @@
+{
+    "task": "T2",
+    "prompt": "Read the provided technical spec. Extract the exact memory limit and the specific database version. If either is missing, output 'Missing'. Format as JSON.\nText: The new deployment requires a minimum of 16GB RAM for the application server. The front-end will utilize Node.js, while the backend relies on PostgreSQL v14.2 for data storage.",
+    "output": "{\n  \"memory_limit\": \"16GB RAM\",\n  \"database_version\": \"PostgreSQL v14.2\"\n}"
+}

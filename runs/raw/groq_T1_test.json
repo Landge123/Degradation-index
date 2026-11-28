@@ -1,0 +1,5 @@
+{
+    "task": "T1",
+    "prompt": "Summarize the text below. You MUST include: (1) The exact date, (2) The specific penalty amount, (3) The name of the judge. Do not include any other names. Format as a bulleted list.\nText: On October 12, 2024, a ruling was issued by Judge Smith regarding the corporate compliance case. The defendant was found liable for failing to disclose assets. As a result, a mandatory penalty of $5,000 was levied against the company.",
+    "output": "- Date: October 12, 2024  \n- Penalty: $5,000  \n- Judge: Judge Smith"
+}
