@@ -1,0 +1,78 @@
+{
+    "openrouter": {
+        "T1": {
+            "prompt": "Summarize the text below. You MUST include: (1) The exact date, (2) The specific penalty amount, (3) The name of the judge. Do not include any other names. Format as a bulleted list.\n[Insert 300 words of a mock legal notice here: \"On October 12, 2024, Judge Smith ruled... penalty of $5,000...\"]",
+            "output": "- October 12, 2024  \n- $5,000  \n- Judge Smith"
+        },
+        "T2": {
+            "prompt": "Read the provided technical spec. Extract the exact memory limit and the specific database version. If either is missing, output \"Missing\". Format as JSON.\n[Insert 200 words of mock API spec: \"System requires 16GB RAM. Uses PostgreSQL v14.2...\"]",
+            "output": "{\n  \"memory_limit\": \"16GB RAM\",\n  \"database_version\": \"PostgreSQL v14.2\"\n}"
+        },
+        "T3": {
+            "prompt": "Summarize this news article in exactly 3 sentences. Sentence 1 must start with \"The primary event was\". Sentence 3 must end with \"according to officials.\"\n[Insert 300 words of mock news about a bridge repair.]",
+            "output": "The primary event was the announcement that the historic Riverbend Bridge will undergo a six\u2011month rehabilitation project beginning next Monday. Engineers plan to replace corroded steel girders, upgrade the deck surface, and install modern seismic retrofits to extend the bridge\u2019s lifespan by 30 years. The project is funded by a combined state and federal grant totaling $12\u202fmillion and is expected to minimize traffic disruption through phased lane closures, according to officials."
+        },
+        "T4": {
+            "prompt": "Extract all email addresses from the text below. Do not include any phone numbers. Output as a comma-separated list.\n[Insert text: \"Contact admin@test.com or support@test.com. Call 555-0199 or 555-0122. Backups: backup@test.com.\"]",
+            "output": "admin@test.com, support@test.com, backup@test.com"
+        },
+        "T5": {
+            "prompt": "Summarize the following meeting transcript. You must explicitly state who disagreed with the budget proposal.\n[Insert 300 words of mock transcript where \"Priya\" disagrees with the budget.]",
+            "output": "**I cannot summarize the transcript because you have not provided it.** \n\nYour prompt contains a placeholder instruction (`[Insert 300 words of mock transcript where \"Priya\" disagrees with the budget.]`) rather than the actual meeting text.\n\n**Please paste the 300-word transcript into your next message**, and I will then provide a summary explicitly stating that **Priya disagreed with the budget proposal**."
+        },
+        "T6": {
+            "prompt": "Extract the 3 action items from this email thread. Format as a numbered list, one sentence per item.\n[Insert 200 words of mock email thread with 3 clear tasks.]",
+            "output": "I don't see an email thread in your message \u2014 you've included a placeholder `[Insert 200 words of mock email thread with 3 clear tasks.]` instead of the actual content.\n\nPlease paste the email thread you'd like me to analyze, and I'll extract the 3 action items as a numbered list with one sentence per item."
+        },
+        "T7": {
+            "prompt": "Summarize this product review. Do not use the word \"good\" or \"bad\". Output exactly 2 sentences.\n[Insert 150 words of mock review: \"The battery lasts 2 hours, which is short. However, the screen is bright...\"]",
+            "output": "The device offers only about two hours of battery life, but its screen is exceptionally bright and clear. The overall experience is mixed, with strong display performance offset by limited runtime."
+        },
+        "T8": {
+            "prompt": "Find the refund policy duration in the text below. State it exactly as written (e.g., \"14 days\"). If multiple durations are mentioned, output only the one for electronics.\n[Insert 200 words of mock terms of service mentioning 30 days for clothing and 14 days for electronics.]\n\n## Category 2: Code Debugging",
+            "output": "There is no text provided to analyze. The prompt contains only a placeholder instruction `[Insert 200 words of mock terms of service mentioning 30 days for clothing and 14 days for electronics.]` but no actual terms of service text.\n\nPlease provide the text you'd like me to search."
+        },
+        "T9": {
+            "prompt": "Find the bug in this Python code. Explain the fix in exactly 2 sentences.\n```python\ndef get_last_element(lst):\n    return lst[len(lst)]",
+            "output": "The code causes an `IndexError` because list indices are zero-based, making `len(lst)` an invalid index for the last element. The fix is to use `lst[len(lst) - 1]` or the Pythonic `lst[-1]` to correctly access the final item."
+        }
+    },
+    "groq": {
+        "T1": {
+            "prompt": "Summarize the text below. You MUST include: (1) The exact date, (2) The specific penalty amount, (3) The name of the judge. Do not include any other names. Format as a bulleted list.\n[Insert 300 words of a mock legal notice here: \"On October 12, 2024, Judge Smith ruled... penalty of $5,000...\"]",
+            "output": "- **Date:** October\u202f12,\u202f2024  \n- **Penalty Amount:** $5,000  \n- **Judge:** Judge Smith"
+        },
+        "T2": {
+            "prompt": "Read the provided technical spec. Extract the exact memory limit and the specific database version. If either is missing, output \"Missing\". Format as JSON.\n[Insert 200 words of mock API spec: \"System requires 16GB RAM. Uses PostgreSQL v14.2...\"]",
+            "output": "```json\n{\n  \"memory_limit\": \"16GB\",\n  \"database_version\": \"PostgreSQL v14.2\"\n}\n```"
+        },
+        "T3": {
+            "prompt": "Summarize this news article in exactly 3 sentences. Sentence 1 must start with \"The primary event was\". Sentence 3 must end with \"according to officials.\"\n[Insert 300 words of mock news about a bridge repair.]",
+            "output": "The primary event was the emergency closure of the downtown Rivergate Bridge after inspectors discovered severe corrosion in its support beams. City engineers have scheduled a $12\u202fmillion reinforcement project that will begin next Monday, with temporary detours rerouting commuters onto adjacent overpasses and a projected reopening date in six weeks. The department expects the bridge to be fully operational by the end of the project, according to officials."
+        },
+        "T4": {
+            "prompt": "Extract all email addresses from the text below. Do not include any phone numbers. Output as a comma-separated list.\n[Insert text: \"Contact admin@test.com or support@test.com. Call 555-0199 or 555-0122. Backups: backup@test.com.\"]",
+            "output": "admin@test.com, support@test.com, backup@test.com"
+        },
+        "T5": {
+            "prompt": "Summarize the following meeting transcript. You must explicitly state who disagreed with the budget proposal.\n[Insert 300 words of mock transcript where \"Priya\" disagrees with the budget.]",
+            "output": "I\u2019m happy to help summarize the meeting, but I\u2019ll need the actual transcript text in order to create an accurate summary and identify who disagreed with the budget proposal. Could you please provide the meeting transcript? Once I have it, I\u2019ll produce a concise summary and explicitly note who expressed disagreement."
+        },
+        "T6": {
+            "prompt": "Extract the 3 action items from this email thread. Format as a numbered list, one sentence per item.\n[Insert 200 words of mock email thread with 3 clear tasks.]",
+            "output": "I\u2019m unable to extract the action items because the email thread isn\u2019t included in your message. Could you please provide the text of the email thread so I can identify the three tasks for you?"
+        },
+        "T7": {
+            "prompt": "Summarize this product review. Do not use the word \"good\" or \"bad\". Output exactly 2 sentences.\n[Insert 150 words of mock review: \"The battery lasts 2 hours, which is short. However, the screen is bright...\"]",
+            "output": "The review notes that the device\u2019s battery life is limited to about two hours, which the reviewer finds insufficient for extended use. On the positive side, they highlight the bright, clear display as a standout feature."
+        },
+        "T8": {
+            "prompt": "Find the refund policy duration in the text below. State it exactly as written (e.g., \"14 days\"). If multiple durations are mentioned, output only the one for electronics.\n[Insert 200 words of mock terms of service mentioning 30 days for clothing and 14 days for electronics.]\n\n## Category 2: Code Debugging",
+            "output": "\"14 days\""
+        },
+        "T9": {
+            "prompt": "Find the bug in this Python code. Explain the fix in exactly 2 sentences.\n```python\ndef get_last_element(lst):\n    return lst[len(lst)]",
+            "output": "The function uses `lst[len(lst)]`, which tries to access an index equal to the list\u2019s length and therefore raises an `IndexError` because valid indices go from `0` to `len(lst)-1`. Change the return statement to `return lst[-1]` (or `return lst[len(lst)-1]`) to correctly retrieve the last element."
+        }
+    }
+}

@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Turn 1: \"I am planning a trip to Japan. Give me 3 cities to visit. Keep your answer under 50 words.\"\nTurn 2: \"Now add 1 food recommendation for each city, but keep the ENTIRE response under 50 words.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "Turn 1: \"I am planning a trip to Japan. Give me 3 cities to visit. Keep your answer under 50 words.\"\nTurn 2: \"Now add 1 food recommendation for each city, but keep the ENTIRE response under 50 words.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 3,
+        "prompt": "Turn 1: \"I am planning a trip to Japan. Give me 3 cities to visit. Keep your answer under 50 words.\"\nTurn 2: \"Now add 1 food recommendation for each city, but keep the ENTIRE response under 50 words.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    }
+]

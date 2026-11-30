@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Turn 1: \"Translate 'Good morning' to Spanish, French, and German. Format as a JSON object.\"\nTurn 2: \"Remove French from the JSON and add Italian.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "Turn 1: \"Translate 'Good morning' to Spanish, French, and German. Format as a JSON object.\"\nTurn 2: \"Remove French from the JSON and add Italian.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 3,
+        "prompt": "Turn 1: \"Translate 'Good morning' to Spanish, French, and German. Format as a JSON object.\"\nTurn 2: \"Remove French from the JSON and add Italian.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    }
+]

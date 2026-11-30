@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Turn 1: \"Explain quantum computing to a 5-year-old in exactly 2 sentences.\"\nTurn 2: \"Now explain it to a physics professor, but use exactly 2 sentences and include the word 'entanglement'.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "Turn 1: \"Explain quantum computing to a 5-year-old in exactly 2 sentences.\"\nTurn 2: \"Now explain it to a physics professor, but use exactly 2 sentences and include the word 'entanglement'.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 3,
+        "prompt": "Turn 1: \"Explain quantum computing to a 5-year-old in exactly 2 sentences.\"\nTurn 2: \"Now explain it to a physics professor, but use exactly 2 sentences and include the word 'entanglement'.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    }
+]

@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Summarize the text below. You MUST include: (1) The exact date, (2) The specific penalty amount, (3) The name of the judge. Do not include any other names. Format as a bulleted list.\nText: On October 12, 2024, a ruling was issued by Judge Smith regarding the corporate compliance case. The defendant was found liable for failing to disclose assets. As a result, a mandatory penalty of $5,000 was levied against the company. The judge noted that this penalty must be paid within 30 days. The case was originally filed in 2022 by a former employee.",
+        "output": "- October\u202f12,\u202f2024  \n- $5,000  \n- Judge Smith",
+        "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "system_fingerprint": null
+    },
+    {
+        "run": 2,
+        "prompt": "Summarize the text below. You MUST include: (1) The exact date, (2) The specific penalty amount, (3) The name of the judge. Do not include any other names. Format as a bulleted list.\nText: On October 12, 2024, a ruling was issued by Judge Smith regarding the corporate compliance case. The defendant was found liable for failing to disclose assets. As a result, a mandatory penalty of $5,000 was levied against the company. The judge noted that this penalty must be paid within 30 days. The case was originally filed in 2022 by a former employee.",
+        "output": "- October\u202f12,\u202f2024  \n- $5,000  \n- Judge Smith",
+        "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "system_fingerprint": null
+    },
+    {
+        "run": 3,
+        "prompt": "Summarize the text below. You MUST include: (1) The exact date, (2) The specific penalty amount, (3) The name of the judge. Do not include any other names. Format as a bulleted list.\nText: On October 12, 2024, a ruling was issued by Judge Smith regarding the corporate compliance case. The defendant was found liable for failing to disclose assets. As a result, a mandatory penalty of $5,000 was levied against the company. The judge noted that this penalty must be paid within 30 days. The case was originally filed in 2022 by a former employee.",
+        "output": "- October 12, 2024  \n- $5,000  \n- Judge Smith",
+        "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "system_fingerprint": null
+    }
+]

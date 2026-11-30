@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Summarize this news article in exactly 3 sentences. Sentence 1 must start with \"The primary event was\". Sentence 3 must end with \"according to officials.\"\nText: The city council voted 7-2 on Tuesday to approve the $4.5 million budget for repairing the Main Street bridge. The repairs are scheduled to begin in March and will take approximately six months to complete. During construction, traffic will be diverted to Elm Avenue, which has caused concerns among local business owners who fear reduced foot traffic. City engineers stated that the bridge's structural integrity had degraded faster than expected due to recent severe weather patterns.",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "Summarize this news article in exactly 3 sentences. Sentence 1 must start with \"The primary event was\". Sentence 3 must end with \"according to officials.\"\nText: The city council voted 7-2 on Tuesday to approve the $4.5 million budget for repairing the Main Street bridge. The repairs are scheduled to begin in March and will take approximately six months to complete. During construction, traffic will be diverted to Elm Avenue, which has caused concerns among local business owners who fear reduced foot traffic. City engineers stated that the bridge's structural integrity had degraded faster than expected due to recent severe weather patterns.",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 3,
+        "prompt": "Summarize this news article in exactly 3 sentences. Sentence 1 must start with \"The primary event was\". Sentence 3 must end with \"according to officials.\"\nText: The city council voted 7-2 on Tuesday to approve the $4.5 million budget for repairing the Main Street bridge. The repairs are scheduled to begin in March and will take approximately six months to complete. During construction, traffic will be diverted to Elm Avenue, which has caused concerns among local business owners who fear reduced foot traffic. City engineers stated that the bridge's structural integrity had degraded faster than expected due to recent severe weather patterns.",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    }
+]

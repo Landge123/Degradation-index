@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Turn 1: \"Write a 3-step recipe for tea. Use bullet points.\"\nTurn 2: \"Combine steps 1 and 2 into a single sentence, and keep step 3 as a bullet point.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "Turn 1: \"Write a 3-step recipe for tea. Use bullet points.\"\nTurn 2: \"Combine steps 1 and 2 into a single sentence, and keep step 3 as a bullet point.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 3,
+        "prompt": "Turn 1: \"Write a 3-step recipe for tea. Use bullet points.\"\nTurn 2: \"Combine steps 1 and 2 into a single sentence, and keep step 3 as a bullet point.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    }
+]

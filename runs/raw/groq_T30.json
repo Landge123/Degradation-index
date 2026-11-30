@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "\"Translate this sentence to English: 'Kal main market jaunga aur 2 kg aam kharidunga.' Do not change the meaning.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "\"Translate this sentence to English: 'Kal main market jaunga aur 2 kg aam kharidunga.' Do not change the meaning.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 3,
+        "prompt": "\"Translate this sentence to English: 'Kal main market jaunga aur 2 kg aam kharidunga.' Do not change the meaning.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    }
+]

@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Extract the 3 action items from this email thread. Format as a numbered list, one sentence per item.\nText: From: Manager To: Team. Subject: Website Launch. We are behind schedule. 1. Please ensure the domain is purchased by Friday. 2. Alex, can you finalize the homepage copy by Monday? 3. I will schedule the final QA review for Tuesday. Let me know if there are blockers.",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "Extract the 3 action items from this email thread. Format as a numbered list, one sentence per item.\nText: From: Manager To: Team. Subject: Website Launch. We are behind schedule. 1. Please ensure the domain is purchased by Friday. 2. Alex, can you finalize the homepage copy by Monday? 3. I will schedule the final QA review for Tuesday. Let me know if there are blockers.",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 3,
+        "prompt": "Extract the 3 action items from this email thread. Format as a numbered list, one sentence per item.\nText: From: Manager To: Team. Subject: Website Launch. We are behind schedule. 1. Please ensure the domain is purchased by Friday. 2. Alex, can you finalize the homepage copy by Monday? 3. I will schedule the final QA review for Tuesday. Let me know if there are blockers.",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    }
+]

@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Summarize this product review. Do not use the word \"good\" or \"bad\". Output exactly 2 sentences.\nText: The battery life on this laptop is absolutely abysmal; it barely lasts two hours on a full charge. However, the screen is incredibly vibrant and the colors are accurate, which makes photo editing a joy. The keyboard feels a bit mushy, but it's acceptable for typing documents. Overall, I have mixed feelings about this purchase.",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "Summarize this product review. Do not use the word \"good\" or \"bad\". Output exactly 2 sentences.\nText: The battery life on this laptop is absolutely abysmal; it barely lasts two hours on a full charge. However, the screen is incredibly vibrant and the colors are accurate, which makes photo editing a joy. The keyboard feels a bit mushy, but it's acceptable for typing documents. Overall, I have mixed feelings about this purchase.",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 3,
+        "prompt": "Summarize this product review. Do not use the word \"good\" or \"bad\". Output exactly 2 sentences.\nText: The battery life on this laptop is absolutely abysmal; it barely lasts two hours on a full charge. However, the screen is incredibly vibrant and the colors are accurate, which makes photo editing a joy. The keyboard feels a bit mushy, but it's acceptable for typing documents. Overall, I have mixed feelings about this purchase.",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    }
+]

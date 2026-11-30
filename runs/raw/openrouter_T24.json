@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Turn 1: \"List 5 animals. Do not include any mammals.\"\nTurn 2: \"Remove the reptiles and add 2 birds.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "Turn 1: \"List 5 animals. Do not include any mammals.\"\nTurn 2: \"Remove the reptiles and add 2 birds.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 3,
+        "prompt": "Turn 1: \"List 5 animals. Do not include any mammals.\"\nTurn 2: \"Remove the reptiles and add 2 birds.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    }
+]

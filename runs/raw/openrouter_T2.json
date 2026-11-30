@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Read the provided technical spec. Extract the exact memory limit and the specific database version. If either is missing, output \"Missing\". Format as JSON.\nText: The new deployment requires a minimum of 16GB RAM for the application server. The front-end will utilize Node.js, while the backend relies on PostgreSQL v14.2 for data storage. Redis is required for caching. The system will run on Ubuntu 22.04 LTS.",
+        "output": "ERROR: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "Read the provided technical spec. Extract the exact memory limit and the specific database version. If either is missing, output \"Missing\". Format as JSON.\nText: The new deployment requires a minimum of 16GB RAM for the application server. The front-end will utilize Node.js, while the backend relies on PostgreSQL v14.2 for data storage. Redis is required for caching. The system will run on Ubuntu 22.04 LTS.",
+        "output": "{\n  \"memory_limit\": \"minimum of 16GB RAM\",\n  \"database_version\": \"PostgreSQL v14.2\"\n}",
+        "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "system_fingerprint": null
+    },
+    {
+        "run": 3,
+        "prompt": "Read the provided technical spec. Extract the exact memory limit and the specific database version. If either is missing, output \"Missing\". Format as JSON.\nText: The new deployment requires a minimum of 16GB RAM for the application server. The front-end will utilize Node.js, while the backend relies on PostgreSQL v14.2 for data storage. Redis is required for caching. The system will run on Ubuntu 22.04 LTS.",
+        "output": "{\n  \"memory_limit\": \"16GB RAM\",\n  \"database_version\": \"PostgreSQL v14.2\"\n}",
+        "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "system_fingerprint": null
+    }
+]

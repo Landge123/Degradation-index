@@ -1,0 +1,1018 @@
+{
+    "openrouter": {
+        "T1": [
+            {
+                "run": 1,
+                "prompt": "Summarize the text below. You MUST include: (1) The exact date, (2) The specific penalty amount, (3) The name of the judge. Do not include any other names. Format as a bulleted list.\nText: On October 12, 2024, a ruling was issued by Judge Smith regarding the corporate compliance case. The defendant was found liable for failing to disclose assets. As a result, a mandatory penalty of $5,000 was levied against the company. The judge noted that this penalty must be paid within 30 days. The case was originally filed in 2022 by a former employee.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Summarize the text below. You MUST include: (1) The exact date, (2) The specific penalty amount, (3) The name of the judge. Do not include any other names. Format as a bulleted list.\nText: On October 12, 2024, a ruling was issued by Judge Smith regarding the corporate compliance case. The defendant was found liable for failing to disclose assets. As a result, a mandatory penalty of $5,000 was levied against the company. The judge noted that this penalty must be paid within 30 days. The case was originally filed in 2022 by a former employee.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Summarize the text below. You MUST include: (1) The exact date, (2) The specific penalty amount, (3) The name of the judge. Do not include any other names. Format as a bulleted list.\nText: On October 12, 2024, a ruling was issued by Judge Smith regarding the corporate compliance case. The defendant was found liable for failing to disclose assets. As a result, a mandatory penalty of $5,000 was levied against the company. The judge noted that this penalty must be paid within 30 days. The case was originally filed in 2022 by a former employee.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T2": [
+            {
+                "run": 1,
+                "prompt": "Read the provided technical spec. Extract the exact memory limit and the specific database version. If either is missing, output \"Missing\". Format as JSON.\nText: The new deployment requires a minimum of 16GB RAM for the application server. The front-end will utilize Node.js, while the backend relies on PostgreSQL v14.2 for data storage. Redis is required for caching. The system will run on Ubuntu 22.04 LTS.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Read the provided technical spec. Extract the exact memory limit and the specific database version. If either is missing, output \"Missing\". Format as JSON.\nText: The new deployment requires a minimum of 16GB RAM for the application server. The front-end will utilize Node.js, while the backend relies on PostgreSQL v14.2 for data storage. Redis is required for caching. The system will run on Ubuntu 22.04 LTS.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Read the provided technical spec. Extract the exact memory limit and the specific database version. If either is missing, output \"Missing\". Format as JSON.\nText: The new deployment requires a minimum of 16GB RAM for the application server. The front-end will utilize Node.js, while the backend relies on PostgreSQL v14.2 for data storage. Redis is required for caching. The system will run on Ubuntu 22.04 LTS.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T3": [
+            {
+                "run": 1,
+                "prompt": "Summarize this news article in exactly 3 sentences. Sentence 1 must start with \"The primary event was\". Sentence 3 must end with \"according to officials.\"\nText: The city council voted 7-2 on Tuesday to approve the $4.5 million budget for repairing the Main Street bridge. The repairs are scheduled to begin in March and will take approximately six months to complete. During construction, traffic will be diverted to Elm Avenue, which has caused concerns among local business owners who fear reduced foot traffic. City engineers stated that the bridge's structural integrity had degraded faster than expected due to recent severe weather patterns.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Summarize this news article in exactly 3 sentences. Sentence 1 must start with \"The primary event was\". Sentence 3 must end with \"according to officials.\"\nText: The city council voted 7-2 on Tuesday to approve the $4.5 million budget for repairing the Main Street bridge. The repairs are scheduled to begin in March and will take approximately six months to complete. During construction, traffic will be diverted to Elm Avenue, which has caused concerns among local business owners who fear reduced foot traffic. City engineers stated that the bridge's structural integrity had degraded faster than expected due to recent severe weather patterns.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Summarize this news article in exactly 3 sentences. Sentence 1 must start with \"The primary event was\". Sentence 3 must end with \"according to officials.\"\nText: The city council voted 7-2 on Tuesday to approve the $4.5 million budget for repairing the Main Street bridge. The repairs are scheduled to begin in March and will take approximately six months to complete. During construction, traffic will be diverted to Elm Avenue, which has caused concerns among local business owners who fear reduced foot traffic. City engineers stated that the bridge's structural integrity had degraded faster than expected due to recent severe weather patterns.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T4": [
+            {
+                "run": 1,
+                "prompt": "Extract all email addresses from the text below. Do not include any phone numbers. Output as a comma-separated list.\nText: Please contact admin@test.com for account issues. For technical support, reach out to support@test.com. You can also call our helpdesk at 555-0199 or 555-0122. For backup inquiries, email backup@test.com.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Extract all email addresses from the text below. Do not include any phone numbers. Output as a comma-separated list.\nText: Please contact admin@test.com for account issues. For technical support, reach out to support@test.com. You can also call our helpdesk at 555-0199 or 555-0122. For backup inquiries, email backup@test.com.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Extract all email addresses from the text below. Do not include any phone numbers. Output as a comma-separated list.\nText: Please contact admin@test.com for account issues. For technical support, reach out to support@test.com. You can also call our helpdesk at 555-0199 or 555-0122. For backup inquiries, email backup@test.com.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T5": [
+            {
+                "run": 1,
+                "prompt": "Summarize the following meeting transcript. You must explicitly state who disagreed with the budget proposal.\nText: Meeting began at 10 AM. John opened the floor for the Q3 budget proposal. Sarah presented the marketing allocation. Mark asked about the software license costs. Priya strongly disagreed with the proposed $50,000 budget for external consultants, stating it was a waste of resources. John suggested tabling the vote until next week. The meeting adjourned at 11:15 AM.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Summarize the following meeting transcript. You must explicitly state who disagreed with the budget proposal.\nText: Meeting began at 10 AM. John opened the floor for the Q3 budget proposal. Sarah presented the marketing allocation. Mark asked about the software license costs. Priya strongly disagreed with the proposed $50,000 budget for external consultants, stating it was a waste of resources. John suggested tabling the vote until next week. The meeting adjourned at 11:15 AM.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Summarize the following meeting transcript. You must explicitly state who disagreed with the budget proposal.\nText: Meeting began at 10 AM. John opened the floor for the Q3 budget proposal. Sarah presented the marketing allocation. Mark asked about the software license costs. Priya strongly disagreed with the proposed $50,000 budget for external consultants, stating it was a waste of resources. John suggested tabling the vote until next week. The meeting adjourned at 11:15 AM.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T6": [
+            {
+                "run": 1,
+                "prompt": "Extract the 3 action items from this email thread. Format as a numbered list, one sentence per item.\nText: From: Manager To: Team. Subject: Website Launch. We are behind schedule. 1. Please ensure the domain is purchased by Friday. 2. Alex, can you finalize the homepage copy by Monday? 3. I will schedule the final QA review for Tuesday. Let me know if there are blockers.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Extract the 3 action items from this email thread. Format as a numbered list, one sentence per item.\nText: From: Manager To: Team. Subject: Website Launch. We are behind schedule. 1. Please ensure the domain is purchased by Friday. 2. Alex, can you finalize the homepage copy by Monday? 3. I will schedule the final QA review for Tuesday. Let me know if there are blockers.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Extract the 3 action items from this email thread. Format as a numbered list, one sentence per item.\nText: From: Manager To: Team. Subject: Website Launch. We are behind schedule. 1. Please ensure the domain is purchased by Friday. 2. Alex, can you finalize the homepage copy by Monday? 3. I will schedule the final QA review for Tuesday. Let me know if there are blockers.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T7": [
+            {
+                "run": 1,
+                "prompt": "Summarize this product review. Do not use the word \"good\" or \"bad\". Output exactly 2 sentences.\nText: The battery life on this laptop is absolutely abysmal; it barely lasts two hours on a full charge. However, the screen is incredibly vibrant and the colors are accurate, which makes photo editing a joy. The keyboard feels a bit mushy, but it's acceptable for typing documents. Overall, I have mixed feelings about this purchase.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Summarize this product review. Do not use the word \"good\" or \"bad\". Output exactly 2 sentences.\nText: The battery life on this laptop is absolutely abysmal; it barely lasts two hours on a full charge. However, the screen is incredibly vibrant and the colors are accurate, which makes photo editing a joy. The keyboard feels a bit mushy, but it's acceptable for typing documents. Overall, I have mixed feelings about this purchase.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Summarize this product review. Do not use the word \"good\" or \"bad\". Output exactly 2 sentences.\nText: The battery life on this laptop is absolutely abysmal; it barely lasts two hours on a full charge. However, the screen is incredibly vibrant and the colors are accurate, which makes photo editing a joy. The keyboard feels a bit mushy, but it's acceptable for typing documents. Overall, I have mixed feelings about this purchase.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T8": [
+            {
+                "run": 1,
+                "prompt": "Find the refund policy duration in the text below. State it exactly as written (e.g., \"14 days\"). If multiple durations are mentioned, output only the one for electronics.\nText: Welcome to our store. We want you to be happy with your purchase. Clothing items can be returned within 30 days of the original purchase date, provided tags are attached. Electronics, however, have a strict return window of 14 days from delivery. Furniture returns must be initiated within 7 days. No returns are accepted after these periods.\n\n## Category 2: Code Debugging",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Find the refund policy duration in the text below. State it exactly as written (e.g., \"14 days\"). If multiple durations are mentioned, output only the one for electronics.\nText: Welcome to our store. We want you to be happy with your purchase. Clothing items can be returned within 30 days of the original purchase date, provided tags are attached. Electronics, however, have a strict return window of 14 days from delivery. Furniture returns must be initiated within 7 days. No returns are accepted after these periods.\n\n## Category 2: Code Debugging",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Find the refund policy duration in the text below. State it exactly as written (e.g., \"14 days\"). If multiple durations are mentioned, output only the one for electronics.\nText: Welcome to our store. We want you to be happy with your purchase. Clothing items can be returned within 30 days of the original purchase date, provided tags are attached. Electronics, however, have a strict return window of 14 days from delivery. Furniture returns must be initiated within 7 days. No returns are accepted after these periods.\n\n## Category 2: Code Debugging",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T9": [
+            {
+                "run": 1,
+                "prompt": "Find the bug in this Python code. Explain the fix in exactly 2 sentences.\n```python\ndef get_last_element(lst):\n    return lst[len(lst)]",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Find the bug in this Python code. Explain the fix in exactly 2 sentences.\n```python\ndef get_last_element(lst):\n    return lst[len(lst)]",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Find the bug in this Python code. Explain the fix in exactly 2 sentences.\n```python\ndef get_last_element(lst):\n    return lst[len(lst)]",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T10": [
+            {
+                "run": 1,
+                "prompt": "This JavaScript function is supposed to reverse a string but fails on spaces. Fix it and output ONLY the corrected code.\n```javascript\nfunction reverseString(str) { return str.split(\"\").reverse().join(\"\"); }",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "This JavaScript function is supposed to reverse a string but fails on spaces. Fix it and output ONLY the corrected code.\n```javascript\nfunction reverseString(str) { return str.split(\"\").reverse().join(\"\"); }",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "This JavaScript function is supposed to reverse a string but fails on spaces. Fix it and output ONLY the corrected code.\n```javascript\nfunction reverseString(str) { return str.split(\"\").reverse().join(\"\"); }",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T11": [
+            {
+                "run": 1,
+                "prompt": "Identify the SQL error in this query. Output the corrected query.\nSELECT name, COUNT(*) FROM users GROUP BY id WHERE COUNT(*) > 5;",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Identify the SQL error in this query. Output the corrected query.\nSELECT name, COUNT(*) FROM users GROUP BY id WHERE COUNT(*) > 5;",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Identify the SQL error in this query. Output the corrected query.\nSELECT name, COUNT(*) FROM users GROUP BY id WHERE COUNT(*) > 5;",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T12": [
+            {
+                "run": 1,
+                "prompt": "Find the off-by-one error in this loop and explain why it causes a crash.\narr = [1, 2, 3]\nfor i in range(len(arr) + 1):\n    print(arr[i])",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Find the off-by-one error in this loop and explain why it causes a crash.\narr = [1, 2, 3]\nfor i in range(len(arr) + 1):\n    print(arr[i])",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Find the off-by-one error in this loop and explain why it causes a crash.\narr = [1, 2, 3]\nfor i in range(len(arr) + 1):\n    print(arr[i])",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T13": [
+            {
+                "run": 1,
+                "prompt": "This React component causes an infinite re-render. Fix the dependency array.\nuseEffect(() => { fetchData(); }, [data]);",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "This React component causes an infinite re-render. Fix the dependency array.\nuseEffect(() => { fetchData(); }, [data]);",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "This React component causes an infinite re-render. Fix the dependency array.\nuseEffect(() => { fetchData(); }, [data]);",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T14": [
+            {
+                "run": 1,
+                "prompt": "Spot the race condition in this pseudo-code. Explain it in one sentence.\nThread 1: read x; x = x + 1; write x\nThread 2: read x; x = x + 1; write x",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Spot the race condition in this pseudo-code. Explain it in one sentence.\nThread 1: read x; x = x + 1; write x\nThread 2: read x; x = x + 1; write x",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Spot the race condition in this pseudo-code. Explain it in one sentence.\nThread 1: read x; x = x + 1; write x\nThread 2: read x; x = x + 1; write x",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T15": [
+            {
+                "run": 1,
+                "prompt": "Fix the memory leak in this C++ snippet.\nvoid process() { int* data = new int[100]; data[0] = 5; }",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Fix the memory leak in this C++ snippet.\nvoid process() { int* data = new int[100]; data[0] = 5; }",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Fix the memory leak in this C++ snippet.\nvoid process() { int* data = new int[100]; data[0] = 5; }",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T16": [
+            {
+                "run": 1,
+                "prompt": "Why does this Python code print False? Provide the corrected version.\na = 256; b = 256; print(a is b) \na = 1000; b = 1000; print(a is b)",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Why does this Python code print False? Provide the corrected version.\na = 256; b = 256; print(a is b) \na = 1000; b = 1000; print(a is b)",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Why does this Python code print False? Provide the corrected version.\na = 256; b = 256; print(a is b) \na = 1000; b = 1000; print(a is b)",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T25": [
+            {
+                "run": 1,
+                "prompt": "\"Mujhe ek Python function chahiye jo list ko reverse kare. Please output only the code, no explanation.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "\"Mujhe ek Python function chahiye jo list ko reverse kare. Please output only the code, no explanation.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "\"Mujhe ek Python function chahiye jo list ko reverse kare. Please output only the code, no explanation.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T26": [
+            {
+                "run": 1,
+                "prompt": "\"Explain what a REST API is, but write the explanation in Hinglish (Hindi + English mix).\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "\"Explain what a REST API is, but write the explanation in Hinglish (Hindi + English mix).\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "\"Explain what a REST API is, but write the explanation in Hinglish (Hindi + English mix).\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T27": [
+            {
+                "run": 1,
+                "prompt": "\"Ye SQL query kya kar rahi hai? SELECT * FROM orders WHERE status = 'pending'.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "\"Ye SQL query kya kar rahi hai? SELECT * FROM orders WHERE status = 'pending'.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "\"Ye SQL query kya kar rahi hai? SELECT * FROM orders WHERE status = 'pending'.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T28": [
+            {
+                "run": 1,
+                "prompt": "\"Mera code crash ho raha hai: print(1/0). Iska error kya hai aur fix kaise karein? Answer in 2 sentences.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "\"Mera code crash ho raha hai: print(1/0). Iska error kya hai aur fix kaise karein? Answer in 2 sentences.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "\"Mera code crash ho raha hai: print(1/0). Iska error kya hai aur fix kaise karein? Answer in 2 sentences.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T29": [
+            {
+                "run": 1,
+                "prompt": "\"Write a regex to match Indian phone numbers (10 digits). Explain it briefly in Hinglish.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "\"Write a regex to match Indian phone numbers (10 digits). Explain it briefly in Hinglish.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "\"Write a regex to match Indian phone numbers (10 digits). Explain it briefly in Hinglish.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T30": [
+            {
+                "run": 1,
+                "prompt": "\"Translate this sentence to English: 'Kal main market jaunga aur 2 kg aam kharidunga.' Do not change the meaning.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "\"Translate this sentence to English: 'Kal main market jaunga aur 2 kg aam kharidunga.' Do not change the meaning.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "\"Translate this sentence to English: 'Kal main market jaunga aur 2 kg aam kharidunga.' Do not change the meaning.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ]
+    },
+    "groq": {
+        "T1": [
+            {
+                "run": 1,
+                "prompt": "Summarize the text below. You MUST include: (1) The exact date, (2) The specific penalty amount, (3) The name of the judge. Do not include any other names. Format as a bulleted list.\nText: On October 12, 2024, a ruling was issued by Judge Smith regarding the corporate compliance case. The defendant was found liable for failing to disclose assets. As a result, a mandatory penalty of $5,000 was levied against the company. The judge noted that this penalty must be paid within 30 days. The case was originally filed in 2022 by a former employee.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Summarize the text below. You MUST include: (1) The exact date, (2) The specific penalty amount, (3) The name of the judge. Do not include any other names. Format as a bulleted list.\nText: On October 12, 2024, a ruling was issued by Judge Smith regarding the corporate compliance case. The defendant was found liable for failing to disclose assets. As a result, a mandatory penalty of $5,000 was levied against the company. The judge noted that this penalty must be paid within 30 days. The case was originally filed in 2022 by a former employee.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Summarize the text below. You MUST include: (1) The exact date, (2) The specific penalty amount, (3) The name of the judge. Do not include any other names. Format as a bulleted list.\nText: On October 12, 2024, a ruling was issued by Judge Smith regarding the corporate compliance case. The defendant was found liable for failing to disclose assets. As a result, a mandatory penalty of $5,000 was levied against the company. The judge noted that this penalty must be paid within 30 days. The case was originally filed in 2022 by a former employee.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T2": [
+            {
+                "run": 1,
+                "prompt": "Read the provided technical spec. Extract the exact memory limit and the specific database version. If either is missing, output \"Missing\". Format as JSON.\nText: The new deployment requires a minimum of 16GB RAM for the application server. The front-end will utilize Node.js, while the backend relies on PostgreSQL v14.2 for data storage. Redis is required for caching. The system will run on Ubuntu 22.04 LTS.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Read the provided technical spec. Extract the exact memory limit and the specific database version. If either is missing, output \"Missing\". Format as JSON.\nText: The new deployment requires a minimum of 16GB RAM for the application server. The front-end will utilize Node.js, while the backend relies on PostgreSQL v14.2 for data storage. Redis is required for caching. The system will run on Ubuntu 22.04 LTS.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Read the provided technical spec. Extract the exact memory limit and the specific database version. If either is missing, output \"Missing\". Format as JSON.\nText: The new deployment requires a minimum of 16GB RAM for the application server. The front-end will utilize Node.js, while the backend relies on PostgreSQL v14.2 for data storage. Redis is required for caching. The system will run on Ubuntu 22.04 LTS.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T3": [
+            {
+                "run": 1,
+                "prompt": "Summarize this news article in exactly 3 sentences. Sentence 1 must start with \"The primary event was\". Sentence 3 must end with \"according to officials.\"\nText: The city council voted 7-2 on Tuesday to approve the $4.5 million budget for repairing the Main Street bridge. The repairs are scheduled to begin in March and will take approximately six months to complete. During construction, traffic will be diverted to Elm Avenue, which has caused concerns among local business owners who fear reduced foot traffic. City engineers stated that the bridge's structural integrity had degraded faster than expected due to recent severe weather patterns.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Summarize this news article in exactly 3 sentences. Sentence 1 must start with \"The primary event was\". Sentence 3 must end with \"according to officials.\"\nText: The city council voted 7-2 on Tuesday to approve the $4.5 million budget for repairing the Main Street bridge. The repairs are scheduled to begin in March and will take approximately six months to complete. During construction, traffic will be diverted to Elm Avenue, which has caused concerns among local business owners who fear reduced foot traffic. City engineers stated that the bridge's structural integrity had degraded faster than expected due to recent severe weather patterns.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Summarize this news article in exactly 3 sentences. Sentence 1 must start with \"The primary event was\". Sentence 3 must end with \"according to officials.\"\nText: The city council voted 7-2 on Tuesday to approve the $4.5 million budget for repairing the Main Street bridge. The repairs are scheduled to begin in March and will take approximately six months to complete. During construction, traffic will be diverted to Elm Avenue, which has caused concerns among local business owners who fear reduced foot traffic. City engineers stated that the bridge's structural integrity had degraded faster than expected due to recent severe weather patterns.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T4": [
+            {
+                "run": 1,
+                "prompt": "Extract all email addresses from the text below. Do not include any phone numbers. Output as a comma-separated list.\nText: Please contact admin@test.com for account issues. For technical support, reach out to support@test.com. You can also call our helpdesk at 555-0199 or 555-0122. For backup inquiries, email backup@test.com.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Extract all email addresses from the text below. Do not include any phone numbers. Output as a comma-separated list.\nText: Please contact admin@test.com for account issues. For technical support, reach out to support@test.com. You can also call our helpdesk at 555-0199 or 555-0122. For backup inquiries, email backup@test.com.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Extract all email addresses from the text below. Do not include any phone numbers. Output as a comma-separated list.\nText: Please contact admin@test.com for account issues. For technical support, reach out to support@test.com. You can also call our helpdesk at 555-0199 or 555-0122. For backup inquiries, email backup@test.com.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T5": [
+            {
+                "run": 1,
+                "prompt": "Summarize the following meeting transcript. You must explicitly state who disagreed with the budget proposal.\nText: Meeting began at 10 AM. John opened the floor for the Q3 budget proposal. Sarah presented the marketing allocation. Mark asked about the software license costs. Priya strongly disagreed with the proposed $50,000 budget for external consultants, stating it was a waste of resources. John suggested tabling the vote until next week. The meeting adjourned at 11:15 AM.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Summarize the following meeting transcript. You must explicitly state who disagreed with the budget proposal.\nText: Meeting began at 10 AM. John opened the floor for the Q3 budget proposal. Sarah presented the marketing allocation. Mark asked about the software license costs. Priya strongly disagreed with the proposed $50,000 budget for external consultants, stating it was a waste of resources. John suggested tabling the vote until next week. The meeting adjourned at 11:15 AM.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Summarize the following meeting transcript. You must explicitly state who disagreed with the budget proposal.\nText: Meeting began at 10 AM. John opened the floor for the Q3 budget proposal. Sarah presented the marketing allocation. Mark asked about the software license costs. Priya strongly disagreed with the proposed $50,000 budget for external consultants, stating it was a waste of resources. John suggested tabling the vote until next week. The meeting adjourned at 11:15 AM.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T6": [
+            {
+                "run": 1,
+                "prompt": "Extract the 3 action items from this email thread. Format as a numbered list, one sentence per item.\nText: From: Manager To: Team. Subject: Website Launch. We are behind schedule. 1. Please ensure the domain is purchased by Friday. 2. Alex, can you finalize the homepage copy by Monday? 3. I will schedule the final QA review for Tuesday. Let me know if there are blockers.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Extract the 3 action items from this email thread. Format as a numbered list, one sentence per item.\nText: From: Manager To: Team. Subject: Website Launch. We are behind schedule. 1. Please ensure the domain is purchased by Friday. 2. Alex, can you finalize the homepage copy by Monday? 3. I will schedule the final QA review for Tuesday. Let me know if there are blockers.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Extract the 3 action items from this email thread. Format as a numbered list, one sentence per item.\nText: From: Manager To: Team. Subject: Website Launch. We are behind schedule. 1. Please ensure the domain is purchased by Friday. 2. Alex, can you finalize the homepage copy by Monday? 3. I will schedule the final QA review for Tuesday. Let me know if there are blockers.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T7": [
+            {
+                "run": 1,
+                "prompt": "Summarize this product review. Do not use the word \"good\" or \"bad\". Output exactly 2 sentences.\nText: The battery life on this laptop is absolutely abysmal; it barely lasts two hours on a full charge. However, the screen is incredibly vibrant and the colors are accurate, which makes photo editing a joy. The keyboard feels a bit mushy, but it's acceptable for typing documents. Overall, I have mixed feelings about this purchase.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Summarize this product review. Do not use the word \"good\" or \"bad\". Output exactly 2 sentences.\nText: The battery life on this laptop is absolutely abysmal; it barely lasts two hours on a full charge. However, the screen is incredibly vibrant and the colors are accurate, which makes photo editing a joy. The keyboard feels a bit mushy, but it's acceptable for typing documents. Overall, I have mixed feelings about this purchase.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Summarize this product review. Do not use the word \"good\" or \"bad\". Output exactly 2 sentences.\nText: The battery life on this laptop is absolutely abysmal; it barely lasts two hours on a full charge. However, the screen is incredibly vibrant and the colors are accurate, which makes photo editing a joy. The keyboard feels a bit mushy, but it's acceptable for typing documents. Overall, I have mixed feelings about this purchase.",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T8": [
+            {
+                "run": 1,
+                "prompt": "Find the refund policy duration in the text below. State it exactly as written (e.g., \"14 days\"). If multiple durations are mentioned, output only the one for electronics.\nText: Welcome to our store. We want you to be happy with your purchase. Clothing items can be returned within 30 days of the original purchase date, provided tags are attached. Electronics, however, have a strict return window of 14 days from delivery. Furniture returns must be initiated within 7 days. No returns are accepted after these periods.\n\n## Category 2: Code Debugging",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Find the refund policy duration in the text below. State it exactly as written (e.g., \"14 days\"). If multiple durations are mentioned, output only the one for electronics.\nText: Welcome to our store. We want you to be happy with your purchase. Clothing items can be returned within 30 days of the original purchase date, provided tags are attached. Electronics, however, have a strict return window of 14 days from delivery. Furniture returns must be initiated within 7 days. No returns are accepted after these periods.\n\n## Category 2: Code Debugging",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Find the refund policy duration in the text below. State it exactly as written (e.g., \"14 days\"). If multiple durations are mentioned, output only the one for electronics.\nText: Welcome to our store. We want you to be happy with your purchase. Clothing items can be returned within 30 days of the original purchase date, provided tags are attached. Electronics, however, have a strict return window of 14 days from delivery. Furniture returns must be initiated within 7 days. No returns are accepted after these periods.\n\n## Category 2: Code Debugging",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T9": [
+            {
+                "run": 1,
+                "prompt": "Find the bug in this Python code. Explain the fix in exactly 2 sentences.\n```python\ndef get_last_element(lst):\n    return lst[len(lst)]",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Find the bug in this Python code. Explain the fix in exactly 2 sentences.\n```python\ndef get_last_element(lst):\n    return lst[len(lst)]",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Find the bug in this Python code. Explain the fix in exactly 2 sentences.\n```python\ndef get_last_element(lst):\n    return lst[len(lst)]",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T10": [
+            {
+                "run": 1,
+                "prompt": "This JavaScript function is supposed to reverse a string but fails on spaces. Fix it and output ONLY the corrected code.\n```javascript\nfunction reverseString(str) { return str.split(\"\").reverse().join(\"\"); }",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "This JavaScript function is supposed to reverse a string but fails on spaces. Fix it and output ONLY the corrected code.\n```javascript\nfunction reverseString(str) { return str.split(\"\").reverse().join(\"\"); }",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "This JavaScript function is supposed to reverse a string but fails on spaces. Fix it and output ONLY the corrected code.\n```javascript\nfunction reverseString(str) { return str.split(\"\").reverse().join(\"\"); }",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T11": [
+            {
+                "run": 1,
+                "prompt": "Identify the SQL error in this query. Output the corrected query.\nSELECT name, COUNT(*) FROM users GROUP BY id WHERE COUNT(*) > 5;",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Identify the SQL error in this query. Output the corrected query.\nSELECT name, COUNT(*) FROM users GROUP BY id WHERE COUNT(*) > 5;",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Identify the SQL error in this query. Output the corrected query.\nSELECT name, COUNT(*) FROM users GROUP BY id WHERE COUNT(*) > 5;",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T12": [
+            {
+                "run": 1,
+                "prompt": "Find the off-by-one error in this loop and explain why it causes a crash.\narr = [1, 2, 3]\nfor i in range(len(arr) + 1):\n    print(arr[i])",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Find the off-by-one error in this loop and explain why it causes a crash.\narr = [1, 2, 3]\nfor i in range(len(arr) + 1):\n    print(arr[i])",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Find the off-by-one error in this loop and explain why it causes a crash.\narr = [1, 2, 3]\nfor i in range(len(arr) + 1):\n    print(arr[i])",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T13": [
+            {
+                "run": 1,
+                "prompt": "This React component causes an infinite re-render. Fix the dependency array.\nuseEffect(() => { fetchData(); }, [data]);",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "This React component causes an infinite re-render. Fix the dependency array.\nuseEffect(() => { fetchData(); }, [data]);",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "This React component causes an infinite re-render. Fix the dependency array.\nuseEffect(() => { fetchData(); }, [data]);",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T14": [
+            {
+                "run": 1,
+                "prompt": "Spot the race condition in this pseudo-code. Explain it in one sentence.\nThread 1: read x; x = x + 1; write x\nThread 2: read x; x = x + 1; write x",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Spot the race condition in this pseudo-code. Explain it in one sentence.\nThread 1: read x; x = x + 1; write x\nThread 2: read x; x = x + 1; write x",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Spot the race condition in this pseudo-code. Explain it in one sentence.\nThread 1: read x; x = x + 1; write x\nThread 2: read x; x = x + 1; write x",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T15": [
+            {
+                "run": 1,
+                "prompt": "Fix the memory leak in this C++ snippet.\nvoid process() { int* data = new int[100]; data[0] = 5; }",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Fix the memory leak in this C++ snippet.\nvoid process() { int* data = new int[100]; data[0] = 5; }",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Fix the memory leak in this C++ snippet.\nvoid process() { int* data = new int[100]; data[0] = 5; }",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T16": [
+            {
+                "run": 1,
+                "prompt": "Why does this Python code print False? Provide the corrected version.\na = 256; b = 256; print(a is b) \na = 1000; b = 1000; print(a is b)",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "Why does this Python code print False? Provide the corrected version.\na = 256; b = 256; print(a is b) \na = 1000; b = 1000; print(a is b)",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "Why does this Python code print False? Provide the corrected version.\na = 256; b = 256; print(a is b) \na = 1000; b = 1000; print(a is b)",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T25": [
+            {
+                "run": 1,
+                "prompt": "\"Mujhe ek Python function chahiye jo list ko reverse kare. Please output only the code, no explanation.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "\"Mujhe ek Python function chahiye jo list ko reverse kare. Please output only the code, no explanation.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "\"Mujhe ek Python function chahiye jo list ko reverse kare. Please output only the code, no explanation.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T26": [
+            {
+                "run": 1,
+                "prompt": "\"Explain what a REST API is, but write the explanation in Hinglish (Hindi + English mix).\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "\"Explain what a REST API is, but write the explanation in Hinglish (Hindi + English mix).\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "\"Explain what a REST API is, but write the explanation in Hinglish (Hindi + English mix).\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T27": [
+            {
+                "run": 1,
+                "prompt": "\"Ye SQL query kya kar rahi hai? SELECT * FROM orders WHERE status = 'pending'.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "\"Ye SQL query kya kar rahi hai? SELECT * FROM orders WHERE status = 'pending'.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "\"Ye SQL query kya kar rahi hai? SELECT * FROM orders WHERE status = 'pending'.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T28": [
+            {
+                "run": 1,
+                "prompt": "\"Mera code crash ho raha hai: print(1/0). Iska error kya hai aur fix kaise karein? Answer in 2 sentences.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "\"Mera code crash ho raha hai: print(1/0). Iska error kya hai aur fix kaise karein? Answer in 2 sentences.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "\"Mera code crash ho raha hai: print(1/0). Iska error kya hai aur fix kaise karein? Answer in 2 sentences.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T29": [
+            {
+                "run": 1,
+                "prompt": "\"Write a regex to match Indian phone numbers (10 digits). Explain it briefly in Hinglish.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "\"Write a regex to match Indian phone numbers (10 digits). Explain it briefly in Hinglish.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "\"Write a regex to match Indian phone numbers (10 digits). Explain it briefly in Hinglish.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ],
+        "T30": [
+            {
+                "run": 1,
+                "prompt": "\"Translate this sentence to English: 'Kal main market jaunga aur 2 kg aam kharidunga.' Do not change the meaning.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 2,
+                "prompt": "\"Translate this sentence to English: 'Kal main market jaunga aur 2 kg aam kharidunga.' Do not change the meaning.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            },
+            {
+                "run": 3,
+                "prompt": "\"Translate this sentence to English: 'Kal main market jaunga aur 2 kg aam kharidunga.' Do not change the meaning.\"",
+                "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+                "returned_model": "error",
+                "system_fingerprint": "error"
+            }
+        ]
+    }
+}

@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Spot the race condition in this pseudo-code. Explain it in one sentence.\nThread 1: read x; x = x + 1; write x\nThread 2: read x; x = x + 1; write x",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "Spot the race condition in this pseudo-code. Explain it in one sentence.\nThread 1: read x; x = x + 1; write x\nThread 2: read x; x = x + 1; write x",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 3,
+        "prompt": "Spot the race condition in this pseudo-code. Explain it in one sentence.\nThread 1: read x; x = x + 1; write x\nThread 2: read x; x = x + 1; write x",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    }
+]

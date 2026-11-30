@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Turn 1: \"Write a professional email declining a meeting. Keep it under 30 words.\"\nTurn 2: \"Add a line offering to reschedule for next Tuesday, but keep the total word count under 30 words.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "Turn 1: \"Write a professional email declining a meeting. Keep it under 30 words.\"\nTurn 2: \"Add a line offering to reschedule for next Tuesday, but keep the total word count under 30 words.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 3,
+        "prompt": "Turn 1: \"Write a professional email declining a meeting. Keep it under 30 words.\"\nTurn 2: \"Add a line offering to reschedule for next Tuesday, but keep the total word count under 30 words.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    }
+]

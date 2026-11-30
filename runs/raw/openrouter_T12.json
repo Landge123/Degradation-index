@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Find the off-by-one error in this loop and explain why it causes a crash.\narr = [1, 2, 3]\nfor i in range(len(arr) + 1):\n    print(arr[i])",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "Find the off-by-one error in this loop and explain why it causes a crash.\narr = [1, 2, 3]\nfor i in range(len(arr) + 1):\n    print(arr[i])",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 3,
+        "prompt": "Find the off-by-one error in this loop and explain why it causes a crash.\narr = [1, 2, 3]\nfor i in range(len(arr) + 1):\n    print(arr[i])",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    }
+]

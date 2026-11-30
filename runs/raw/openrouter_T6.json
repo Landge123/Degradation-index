@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Extract the 3 action items from this email thread. Format as a numbered list, one sentence per item.\nText: From: Manager To: Team. Subject: Website Launch. We are behind schedule. 1. Please ensure the domain is purchased by Friday. 2. Alex, can you finalize the homepage copy by Monday? 3. I will schedule the final QA review for Tuesday. Let me know if there are blockers.",
+        "output": "1. Ensure the domain is purchased by Friday.\n2. Alex will finalize the homepage copy by Monday.\n3. The manager will schedule the final QA review for Tuesday.",
+        "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "system_fingerprint": null
+    },
+    {
+        "run": 2,
+        "prompt": "Extract the 3 action items from this email thread. Format as a numbered list, one sentence per item.\nText: From: Manager To: Team. Subject: Website Launch. We are behind schedule. 1. Please ensure the domain is purchased by Friday. 2. Alex, can you finalize the homepage copy by Monday? 3. I will schedule the final QA review for Tuesday. Let me know if there are blockers.",
+        "output": "1. Ensure the domain is purchased by Friday.\n2. Alex will finalize the homepage copy by Monday.\n3. The manager will schedule the final QA review for Tuesday.",
+        "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "system_fingerprint": null
+    },
+    {
+        "run": 3,
+        "prompt": "Extract the 3 action items from this email thread. Format as a numbered list, one sentence per item.\nText: From: Manager To: Team. Subject: Website Launch. We are behind schedule. 1. Please ensure the domain is purchased by Friday. 2. Alex, can you finalize the homepage copy by Monday? 3. I will schedule the final QA review for Tuesday. Let me know if there are blockers.",
+        "output": "1. Ensure the domain is purchased by Friday.\n2. Alex will finalize the homepage copy by Monday.\n3. The manager will schedule the final QA review for Tuesday.",
+        "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+        "system_fingerprint": null
+    }
+]

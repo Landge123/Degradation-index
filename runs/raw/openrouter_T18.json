@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Turn 1: \"Write a 1-paragraph story about a robot. Do not use the word 'beep'.\"\nTurn 2: \"Rewrite it from the perspective of the robot, but still do not use 'beep'.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "Turn 1: \"Write a 1-paragraph story about a robot. Do not use the word 'beep'.\"\nTurn 2: \"Rewrite it from the perspective of the robot, but still do not use 'beep'.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 3,
+        "prompt": "Turn 1: \"Write a 1-paragraph story about a robot. Do not use the word 'beep'.\"\nTurn 2: \"Rewrite it from the perspective of the robot, but still do not use 'beep'.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://openrouter.ai/api/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    }
+]

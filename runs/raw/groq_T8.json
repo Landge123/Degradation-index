@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Find the refund policy duration in the text below. State it exactly as written (e.g., \"14 days\"). If multiple durations are mentioned, output only the one for electronics.\nText: Welcome to our store. We want you to be happy with your purchase. Clothing items can be returned within 30 days of the original purchase date, provided tags are attached. Electronics, however, have a strict return window of 14 days from delivery. Furniture returns must be initiated within 7 days. No returns are accepted after these periods.\n\n## Category 2: Code Debugging",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "Find the refund policy duration in the text below. State it exactly as written (e.g., \"14 days\"). If multiple durations are mentioned, output only the one for electronics.\nText: Welcome to our store. We want you to be happy with your purchase. Clothing items can be returned within 30 days of the original purchase date, provided tags are attached. Electronics, however, have a strict return window of 14 days from delivery. Furniture returns must be initiated within 7 days. No returns are accepted after these periods.\n\n## Category 2: Code Debugging",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 3,
+        "prompt": "Find the refund policy duration in the text below. State it exactly as written (e.g., \"14 days\"). If multiple durations are mentioned, output only the one for electronics.\nText: Welcome to our store. We want you to be happy with your purchase. Clothing items can be returned within 30 days of the original purchase date, provided tags are attached. Electronics, however, have a strict return window of 14 days from delivery. Furniture returns must be initiated within 7 days. No returns are accepted after these periods.\n\n## Category 2: Code Debugging",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    }
+]

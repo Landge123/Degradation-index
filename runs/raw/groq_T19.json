@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Turn 1: \"List 3 Python libraries for data visualization. Only output the names.\"\nTurn 2: \"Now rank them by popularity, but do not repeat their names in your explanation.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "Turn 1: \"List 3 Python libraries for data visualization. Only output the names.\"\nTurn 2: \"Now rank them by popularity, but do not repeat their names in your explanation.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 3,
+        "prompt": "Turn 1: \"List 3 Python libraries for data visualization. Only output the names.\"\nTurn 2: \"Now rank them by popularity, but do not repeat their names in your explanation.\"",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    }
+]

@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Extract all email addresses from the text below. Do not include any phone numbers. Output as a comma-separated list.\nText: Please contact admin@test.com for account issues. For technical support, reach out to support@test.com. You can also call our helpdesk at 555-0199 or 555-0122. For backup inquiries, email backup@test.com.",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "Extract all email addresses from the text below. Do not include any phone numbers. Output as a comma-separated list.\nText: Please contact admin@test.com for account issues. For technical support, reach out to support@test.com. You can also call our helpdesk at 555-0199 or 555-0122. For backup inquiries, email backup@test.com.",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 3,
+        "prompt": "Extract all email addresses from the text below. Do not include any phone numbers. Output as a comma-separated list.\nText: Please contact admin@test.com for account issues. For technical support, reach out to support@test.com. You can also call our helpdesk at 555-0199 or 555-0122. For backup inquiries, email backup@test.com.",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    }
+]

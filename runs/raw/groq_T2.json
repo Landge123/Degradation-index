@@ -1,0 +1,23 @@
+[
+    {
+        "run": 1,
+        "prompt": "Read the provided technical spec. Extract the exact memory limit and the specific database version. If either is missing, output \"Missing\". Format as JSON.\nText: The new deployment requires a minimum of 16GB RAM for the application server. The front-end will utilize Node.js, while the backend relies on PostgreSQL v14.2 for data storage. Redis is required for caching. The system will run on Ubuntu 22.04 LTS.",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 2,
+        "prompt": "Read the provided technical spec. Extract the exact memory limit and the specific database version. If either is missing, output \"Missing\". Format as JSON.\nText: The new deployment requires a minimum of 16GB RAM for the application server. The front-end will utilize Node.js, while the backend relies on PostgreSQL v14.2 for data storage. Redis is required for caching. The system will run on Ubuntu 22.04 LTS.",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    },
+    {
+        "run": 3,
+        "prompt": "Read the provided technical spec. Extract the exact memory limit and the specific database version. If either is missing, output \"Missing\". Format as JSON.\nText: The new deployment requires a minimum of 16GB RAM for the application server. The front-end will utilize Node.js, while the backend relies on PostgreSQL v14.2 for data storage. Redis is required for caching. The system will run on Ubuntu 22.04 LTS.",
+        "output": "ERROR: 401 Client Error: Unauthorized for url: https://api.groq.com/openai/v1/chat/completions",
+        "returned_model": "error",
+        "system_fingerprint": "error"
+    }
+]

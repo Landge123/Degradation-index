@@ -2,4 +2,4 @@ model,task_id,score,notes
 openrouter,T1,3,Bulleted list. Exact date, penalty, judge.
 openrouter,T2,2,Valid JSON but missed "v" in version.
 groq,T1,3,Perfect.
-groq,T2,1,Failed JSON format. Used markdown blocks.
+groq,T2,1,Failed JSON format. Used markdown blocks. 
