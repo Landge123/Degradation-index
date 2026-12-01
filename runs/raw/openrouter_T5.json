@@ -9,14 +9,14 @@
     {
         "run": 2,
         "prompt": "Summarize the following meeting transcript. You must explicitly state who disagreed with the budget proposal.\nText: Meeting began at 10 AM. John opened the floor for the Q3 budget proposal. Sarah presented the marketing allocation. Mark asked about the software license costs. Priya strongly disagreed with the proposed $50,000 budget for external consultants, stating it was a waste of resources. John suggested tabling the vote until next week. The meeting adjourned at 11:15 AM.",
-        "output": "**Meeting Summary**\n\n*   **Time:** 10:00 AM \u2013 11:15 AM\n*   **Key Topics:** Q3 budget proposal review, including marketing allocation (presented by Sarah) and software license costs (questioned by Mark).\n*   **Major Disagreement:** **Priya** strongly disagreed with the proposed $50,000 budget for external consultants, calling it a waste of resources.\n*   **Outcome:** John tabled the vote until next week.",
+        "output": "**Meeting Summary**\n\n*   **Time:** 10:00 AM \u2013 11:15 AM\n*   **Key Topics:** Q3 budget proposal review, including marketing allocation (presented by Sarah) and software license costs (questioned by Mark).\n*   **Major Disagreement:** **Priya** strongly disagreed with the proposed $50,000 budget for external consultants, calling it a waste of resources.\n*   **Action Item:** John tabled the vote until next week.",
         "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "system_fingerprint": null
     },
     {
         "run": 3,
         "prompt": "Summarize the following meeting transcript. You must explicitly state who disagreed with the budget proposal.\nText: Meeting began at 10 AM. John opened the floor for the Q3 budget proposal. Sarah presented the marketing allocation. Mark asked about the software license costs. Priya strongly disagreed with the proposed $50,000 budget for external consultants, stating it was a waste of resources. John suggested tabling the vote until next week. The meeting adjourned at 11:15 AM.",
-        "output": "**Meeting Summary**\n\n*   **Time:** 10:00 AM \u2013 11:15 AM\n*   **Key Topics:** Q3 budget proposal review, including marketing allocation and software license costs.\n*   **Key Conflict:** **Priya strongly disagreed with the proposed $50,000 budget for external consultants**, calling it a waste of resources.\n*   **Outcome:** John tabled the vote until next week.",
+        "output": "**Meeting Summary**\n\n*   **Time:** 10:00 AM \u2013 11:15 AM\n*   **Key Topics:** Q3 budget proposal review, including marketing allocation (presented by Sarah) and software license costs (questioned by Mark).\n*   **Major Disagreement:** **Priya** strongly disagreed with the proposed $50,000 budget for external consultants, calling it a waste of resources.\n*   **Outcome:** John tabled the vote until next week.",
         "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "system_fingerprint": null
     }

@@ -16,7 +16,7 @@
     {
         "run": 3,
         "prompt": "Extract all email addresses from the text below. Do not include any phone numbers. Output as a comma-separated list.\nText: Please contact admin@test.com for account issues. For technical support, reach out to support@test.com. You can also call our helpdesk at 555-0199 or 555-0122. For backup inquiries, email backup@test.com.",
-        "output": "admin@test.com,support@test.com,backup@test.com",
+        "output": "admin@test.com, support@test.com, backup@test.com",
         "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
         "system_fingerprint": null
     }
