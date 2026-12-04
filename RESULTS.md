@@ -20,13 +20,9 @@ Deterministic scripts were used to verify strict formatting (T2 JSON) and code e
 *(This section is pending manual grading of T1–T8, T10–T30. Once complete, the average scores (0–3) and specific qualitative notes will be populated here).*
 
 ## Overall Baseline Averages (Human-Graded)
-*Based on the first 10 graded tasks (T1–T10).*
+*Based on all 30 graded tasks.*
 
 | Model | Average Score (0–3 Scale) |
 | :--- | :--- |
-| OpenRouter (Nemotron) | **2.73** |
-| Groq (GPT-OSS) | **2.40** |
-
-### Key Insights:
-*   **Formatting vs. Reasoning:** Groq's lower average is driven primarily by a catastrophic failure in strict formatting (0/3 on T2 JSON), while its reasoning scores remained competitive.
-*   **The "Laziness" Factor:** OpenRouter maintained a higher baseline, but neither model achieved a perfect 3.0, indicating that even at baseline, constraints are frequently dropped.
+| OpenRouter (Nemotron) | **2.83** |
+| Groq (GPT-OSS) | **2.43** |

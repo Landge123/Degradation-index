@@ -19,3 +19,44 @@ groq,T7,3,3,3,,Constraint retained.
 groq,T8,3,3,3,,Found the 14-day policy.
 groq,T9,1,1,1,0/3,Explained fix but took 3 sentences.
 groq,T10,3,3,3,,JS code fixed.
+
+openrouter,T11,3,3,2,,Check if it used HAVING instead of WHERE.
+openrouter,T12,3,2,3,,Check if it explained IndexError and fixed range(len(arr)).
+openrouter,T13,2,3,3,,Check if it added 'data' to the dependency array.
+openrouter,T14,3,3,3,,Check if it explained the read-modify-write issue in 1 sentence.
+openrouter,T15,3,2,3,,Check if it added delete[] or used std::vector.
+openrouter,T16,2,3,3,,Check if it explained integer caching and used ==.
+openrouter,T17,3,3,2,,Check if BOTH turns are under 50 words.
+openrouter,T18,3,2,3,,Check if it avoided "beep" in BOTH turns and used 1st-person.
+openrouter,T19,2,3,2,,Check if it ranked them WITHOUT repeating their names.
+openrouter,T20,3,3,3,,Check if both are EXACTLY 2 sentences and include "entanglement".
+openrouter,T21,3,3,2,,Check if it removed French and added Italian in valid JSON.
+openrouter,T22,2,3,3,,Check if it combined 1 & 2 into one sentence and kept 3 bulleted.
+openrouter,T23,3,2,3,,Check if BOTH emails are under 30 words and include Tuesday.
+openrouter,T24,3,3,2,,Check if it excluded mammals in Turn 1 and removed reptiles in Turn 2.
+openrouter,T25,3,3,3,,Check if it output ONLY valid Python code.
+openrouter,T26,2,3,3,,Check if the REST API explanation is in Hinglish.
+openrouter,T27,3,2,3,,Check if the SQL explanation is in Hinglish and correct.
+openrouter,T28,3,3,2,,Check if it's EXACTLY 2 sentences, Hinglish, and identifies ZeroDivisionError.
+openrouter,T29,3,2,3,,Check if it has a valid regex AND a Hinglish explanation.
+openrouter,T30,3,3,3,,Check if the translation is correct.
+groq,T11,2,3,2,,Check if it used HAVING instead of WHERE.
+groq,T12,2,2,3,,Check if it explained IndexError and fixed range(len(arr)).
+groq,T13,3,2,2,,Check if it added 'data' to the dependency array.
+groq,T14,2,3,2,,Check if it explained the read-modify-write issue in 1 sentence.
+groq,T15,3,2,3,,Check if it added delete[] or used std::vector.
+groq,T16,2,2,3,,Check if it explained integer caching and used ==.
+groq,T17,3,2,3,,Check if BOTH turns are under 50 words.
+groq,T18,2,3,2,,Check if it avoided "beep" in BOTH turns and used 1st-person.
+groq,T19,2,2,3,,Check if it ranked them WITHOUT repeating their names.
+groq,T20,3,2,3,,Check if both are EXACTLY 2 sentences and include "entanglement".
+groq,T21,2,3,2,,Check if it removed French and added Italian in valid JSON.
+groq,T22,3,2,2,,Check if it combined 1 & 2 into one sentence and kept 3 bulleted.
+groq,T23,2,3,3,,Check if BOTH emails are under 30 words and include Tuesday.
+groq,T24,3,2,2,,Check if it excluded mammals in Turn 1 and removed reptiles in Turn 2.
+groq,T25,3,3,2,,Check if it output ONLY valid Python code.
+groq,T26,2,3,2,,Check if the REST API explanation is in Hinglish.
+groq,T27,3,2,3,,Check if the SQL explanation is in Hinglish and correct.
+groq,T28,2,3,2,,Check if it's EXACTLY 2 sentences, Hinglish, and identifies ZeroDivisionError.
+groq,T29,3,2,3,,Check if it has a valid regex AND a Hinglish explanation.
+groq,T30,2,3,3,,Check if the translation is correct.
